@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  fraud_detection_api:
+    build: .
+    container_name: fraud_api_service
+    ports:
+      - "8000:8000"
+    environment:
+      - ENV=production
+    restart: always
